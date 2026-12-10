@@ -108,7 +108,7 @@ pub struct User {
     auth_time: Option<u32>,
     jti: String,
     iss: String,
-    aud: String,
+    aud: Vec<String>,
     sub: String,
     typ: String,
     azp: String,
